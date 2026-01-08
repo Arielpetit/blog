@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-01-08T14:26:30+01:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">My Professional Blog</title><subtitle>A clean, modern, and professional Jekyll blog.</subtitle><author><name>Ariel Petit</name></author><entry><title type="html">The Rise of AI-Driven Development</title><link href="http://localhost:4000/tech/ai/ai-driven-development/" rel="alternate" type="text/html" title="The Rise of AI-Driven Development" /><published>2026-01-08T00:00:00+01:00</published><updated>2026-01-08T00:00:00+01:00</updated><id>http://localhost:4000/tech/ai/ai-driven-development</id><content type="html" xml:base="http://localhost:4000/tech/ai/ai-driven-development/"><![CDATA[<p>Artificial Intelligence is no longer just a buzzword; it’s becoming a core part of the software development lifecycle. From GitHub Copilot to advanced agentic AI, the tools we use are evolving rapidly.</p>
+
+<h2 id="the-shift-to-agentic-workflows">The Shift to Agentic Workflows</h2>
+
+<p>We are moving from simple code completion to autonomous agents that can understand complex tasks, plan implementations, and even verify their own work. This shift promises to significantly increase developer productivity and allow us to focus on higher-level architectural decisions.</p>
+
+<blockquote>
+  <p>“The best way to predict the future is to invent it.” - Alan Kay</p>
+</blockquote>
+
+<h3 id="key-benefits">Key Benefits</h3>
+<ul>
+  <li><strong>Faster Prototyping</strong>: AI can scaffold entire projects in minutes.</li>
+  <li><strong>Improved Code Quality</strong>: Automated linting and testing powered by AI.</li>
+  <li><strong>Reduced Cognitive Load</strong>: Agents handle the boilerplate, developers handle the logic.</li>
+</ul>
+
+<p>Stay tuned as we explore more about this exciting frontier.</p>]]></content><author><name>Ariel Petit</name></author><category term="tech" /><category term="ai" /><category term="development" /><category term="productivity" /><summary type="html"><![CDATA[How AI agents are transforming the way we write, test, and deploy code.]]></summary></entry><entry><title type="html">The Future of Web Development</title><link href="http://localhost:4000/tech/web/future-of-web-dev/" rel="alternate" type="text/html" title="The Future of Web Development" /><published>2026-01-07T00:00:00+01:00</published><updated>2026-01-07T00:00:00+01:00</updated><id>http://localhost:4000/tech/web/future-of-web-dev</id><content type="html" xml:base="http://localhost:4000/tech/web/future-of-web-dev/"><![CDATA[<p>Web development is evolving at a rapid pace. From the rise of static site generators to the adoption of modern CSS frameworks, the landscape is constantly shifting.</p>
+
+<p>In this post, we’ll dive into why Jekyll remains a top choice for developers who value simplicity, performance, and security.</p>
+
+<h3 id="why-jekyll">Why Jekyll?</h3>
+<p>Jekyll is a simple, blog-aware, static site generator. It takes your content, renders Markdown and Liquid templates, and spits out a complete, static website ready to be served by Apache, Nginx, or another web server.</p>
+
+<ol>
+  <li><strong>Performance</strong>: Static sites are incredibly fast.</li>
+  <li><strong>Security</strong>: No database means fewer vulnerabilities.</li>
+  <li><strong>Simplicity</strong>: Write in Markdown and focus on content.</li>
+</ol>
+
+<p>Stay tuned for more updates!</p>]]></content><author><name>Ariel Petit</name></author><category term="Tech" /><category term="Web" /><category term="Jekyll" /><category term="Frontend" /><summary type="html"><![CDATA[Exploring the latest trends in web development and how Jekyll fits into the modern ecosystem.]]></summary></entry><entry><title type="html">Mastering Minimal Mistakes</title><link href="http://localhost:4000/tutorials/mastering-minimal-mistakes/" rel="alternate" type="text/html" title="Mastering Minimal Mistakes" /><published>2026-01-06T00:00:00+01:00</published><updated>2026-01-06T00:00:00+01:00</updated><id>http://localhost:4000/tutorials/mastering-minimal-mistakes</id><content type="html" xml:base="http://localhost:4000/tutorials/mastering-minimal-mistakes/"><![CDATA[<p>The Minimal Mistakes theme is one of the most versatile themes available for Jekyll. It’s packed with features and highly customizable.</p>
+
+<h3 id="key-features">Key Features</h3>
+<ul>
+  <li><strong>Responsive Layouts</strong>: Looks great on any device.</li>
+  <li><strong>Multiple Skins</strong>: Choose from several built-in color schemes.</li>
+  <li><strong>SEO Ready</strong>: Built-in support for SEO tags.</li>
+</ul>
+
+<p>In this tutorial, we will cover the basics of setting up your <code class="language-plaintext highlighter-rouge">_config.yml</code> and customizing the navigation bar.</p>
+
+<h4 id="customizing-skins">Customizing Skins</h4>
+<p>You can easily change the look of your blog by modifying the <code class="language-plaintext highlighter-rouge">minimal_mistakes_skin</code> variable in your <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">minimal_mistakes_skin</span><span class="pi">:</span> <span class="s2">"</span><span class="s">air"</span>
+</code></pre></div></div>
+
+<p>Try it out and see which one fits your style!</p>]]></content><author><name>Ariel Petit</name></author><category term="Tutorials" /><category term="Jekyll" /><category term="Theme" /><summary type="html"><![CDATA[A guide on how to customize and get the most out of the Minimal Mistakes Jekyll theme.]]></summary></entry></feed>

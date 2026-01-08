@@ -1,0 +1,86 @@
+# Welcome to Jekyll!
+#
+# This config file is meant for settings that affect your whole blog, such as
+# author details, social links, etc.
+
+# Site Settings
+title: "My Professional Blog"
+description: "A clean, modern, and professional Jekyll blog."
+url: "https://example.com" # the base hostname & protocol for your site
+baseurl: "" # the subpath of your site, e.g. /blog
+repository: "username/repo"
+
+# Author Settings
+author:
+  name: "Ariel Petit"
+  avatar: "/assets/images/bio-photo.jpg"
+  bio: "Senior Software Architect & Digital Strategist. Exploring the intersection of technology, design, and professional development."
+  location: "San Francisco, CA"
+  links:
+    - label: "Twitter"
+      icon: "fab fa-fw fa-twitter-square"
+      url: "https://twitter.com/username"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/username"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://linkedin.com/in/username"
+
+# Theme Settings
+theme: "minimal-mistakes-jekyll"
+minimal_mistakes_skin: "air" # Premium clean skin
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-include-cache
+
+# Pagination
+paginate: 6
+paginate_path: /blog/page:num/
+
+# Markdown
+markdown: kramdown
+highlighter: rouge
+
+# Collections
+collections:
+  posts:
+    output: true
+    permalink: /:categories/:title/
+
+# Defaults
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+# Navigation (moved to _data/navigation.yml)
+# navigation:
+#   - title: "Home"
+#     url: /
+#   - title: "Blog"
+#     url: /blog/
+#   - title: "About"
+#     url: /about/
+#   - title: "Contact"
+#     url: /contact/
